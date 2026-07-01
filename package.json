@@ -1,0 +1,40 @@
+{
+	"name": "@crazygl/hero-chrome-waves",
+	"version": "0.1.0",
+	"description": "Liquid Chrome Waves — reflective ocean of chrome lit by procedural studio HDRI.",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./metadata.json": "./metadata.json",
+		"./style.css": "./style.css"
+	},
+	"files": [
+		"dist",
+		"metadata.json",
+		"style.css",
+		"LICENSE"
+	],
+	"dependencies": {
+		"@crazygl/core": "^0.1.0"
+	},
+	"peerDependencies": {
+		"react": ">=18",
+		"react-dom": ">=18"
+	},
+	"license": "Apache-2.0",
+	"author": "ybouane",
+	"homepage": "https://crazygl.com/hero/chrome-waves",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/crazygl-com/hero-chrome-waves.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	}
+}
