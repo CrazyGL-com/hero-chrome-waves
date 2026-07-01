@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-chrome-waves",
-	"version": "0.1.0",
-	"description": "Liquid Chrome Waves — reflective ocean of chrome lit by procedural studio HDRI.",
+	"version": "0.1.1",
+	"description": "Liquid Chrome Waves — An undulating ocean of liquid chrome. Six dispersive waves displace a mirror surface; a procedural studio HDRI stretches and warps across every crest. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,30 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"chrome",
+		"metal",
+		"waves",
+		"reflective",
+		"hdri",
+		"premium",
+		"chrome-waves",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-chrome-waves/issues"
 	}
 }
